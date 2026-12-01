@@ -3,7 +3,7 @@ const fs = require('fs');
 const path = require('path');
 
 const BASE = 'https://x8usa.top/';
-const OUTPUT = path.join(__dirname, 'x8usa');
+const OUTPUT = __dirname;
 
 async function download(url) {
     try {
